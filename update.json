@@ -1,0 +1,15 @@
+{
+  "version_code": 128,
+  "version_name": "1.2.8",
+  "apk_url": "https://github.com/JiangMak-Yiu/aiimg/releases/download/v1.2.8/aiimg-1.2.8.apk",
+  "size": 5320047,
+  "sha256": "797160909c2800271c13d5a6d034a09fe3e812bf79900b255b1485a865e9b54b",
+  "published_at": "2026-12-18",
+  "force": false,
+  "changelog": [
+    "「设置 → 软件更新」改为从 GitHub 仓库读取更新清单（README/Releases 同一处）",
+    "新增「GitHub 加速源」设置：支持前缀或 {url} 模板，检测更新和下载安装包都走它",
+    "GitHub 连不上时自动回落到站点清单，不影响检测",
+    "号池状态卡改版、画廊排序/分组收进「画廊设置」二级页"
+  ]
+}
