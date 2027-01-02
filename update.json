@@ -1,18 +1,18 @@
 {
-  "version_code": 131,
-  "version_name": "1.4.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/aiimg/releases/download/v1.4.0/aiimg-1.4.0.apk",
-  "size": 5330951,
-  "sha256": "df491cd6caabea8a125f41c615b385dd1f21da98931efdbbb4bdec59e22cbb01",
+  "version_code": 132,
+  "version_name": "1.5.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/aiimg/releases/download/v1.5.0/aiimg-1.5.0.apk",
+  "size": 5334667,
+  "sha256": "cec6196b8963e1ced83b40a9d778811f540ffed9afd7324323ee67a10d966712",
   "published_at": "2027-01-02",
   "force": false,
   "changelog": [
-    "下载进度不再因切页丢失",
-    "已下好的安装包重进可直接安装",
-    "底部设置图标加新版本小红点",
-    "支持强制更新提示",
-    "新增出图完成通知开关",
-    "提示词可收藏，一键填回输入框",
-    "新增关于页：版本 / 更新说明 / 许可"
+    "强制更新会整屏拦截，必须装新版",
+    "批量任务可中途停止剩余",
+    "画廊可按模型、尺寸、画质、置顶筛选",
+    "升级后弹一次更新说明",
+    "出图通知带预览图，可引导开权限",
+    "备份可一键分享给别人",
+    "关于页可清理更新下载缓存"
   ]
 }
