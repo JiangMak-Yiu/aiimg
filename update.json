@@ -1,18 +1,12 @@
 {
-  "version_code": 132,
-  "version_name": "1.5.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/aiimg/releases/download/v1.5.0/aiimg-1.5.0.apk",
-  "size": 5334667,
-  "sha256": "cec6196b8963e1ced83b40a9d778811f540ffed9afd7324323ee67a10d966712",
+  "version_code": 133,
+  "version_name": "1.5.1",
+  "apk_url": "https://github.com/JiangMak-Yiu/aiimg/releases/download/v1.5.1/aiimg-1.5.1.apk",
+  "size": 5334731,
+  "sha256": "e9f3acdf78a0efb0ee3bffcf92f6cbce1a4addbc02bda5d0f28b3a6775cfcf29",
   "published_at": "2027-01-02",
   "force": false,
   "changelog": [
-    "强制更新会整屏拦截，必须装新版",
-    "批量任务可中途停止剩余",
-    "画廊可按模型、尺寸、画质、置顶筛选",
-    "升级后弹一次更新说明",
-    "出图通知带预览图，可引导开权限",
-    "备份可一键分享给别人",
-    "关于页可清理更新下载缓存"
+    "修筛选弹窗里尺寸一排挤在一起的问题"
   ]
 }
